@@ -1,0 +1,19 @@
+<mujoco model="probe">
+
+    <worldbody>
+        <!-- <camera name="floating"  pos="0 -2 0" xyaxes="1 0 0 0 0 1" mode="static" fovy="90"/> -->
+        <body name="base">
+            <joint name="x1" type="slide" axis="1 0 0"/>
+            <joint name="x2" type="slide" axis="0 1 0"/>
+            <joint name="x3" type="slide" axis="0 0 1"/>
+            <geom type="box" size=".1 .1 .1"/>
+        </body>
+    </worldbody>
+
+    <actuator>
+        <position name="x1" joint="x1" ctrlrange="-10 10"/>
+        <position name="x2" joint="x2" ctrlrange="-10 10"/>
+        <position name="x3" joint="x3" ctrlrange="-100 100"/>
+    </actuator>
+
+</mujoco>

@@ -1,0 +1,10 @@
+<mujoco model="probe_scene">
+
+  <include file="probe.xml"/>
+
+    <worldbody>
+        <light pos="0 0 3" dir="0 0 -1" directional="false"/>
+        <!-- <geom name="floor" size="0 0 .125" type="plane" conaffinity="1"/> -->
+    </worldbody>
+
+</mujoco>
